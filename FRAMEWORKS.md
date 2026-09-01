@@ -1,97 +1,76 @@
 # 🏗️ Frameworks & Runtimes
 
-> Agent frameworks with **native A2A protocol support** — build, deploy, and orchestrate A2A-compliant agents.
+> Agent frameworks and runtimes with **native A2A protocol support** or active integration adapters.
 
 ---
 
 ## 🎯 Selection Criteria
 
 | Requirement | Why It Matters |
-|-------------|----------------|
-| Native A2A server/client | No wrapper hacks; first-class protocol support |
-| Active maintenance | Commits/releases within 90 days |
-| Production users | Real deployments, not just demos |
-| Multi-language or polyglot | Team flexibility |
+|---|---|
+| **A2A Support** | Native server/client or well-documented adapter |
+| **Active Maintenance** | Active repository commits, releases, and community support |
+| **Production Utility** | Used in real multi-agent architectures |
+| **Polyglot & Extensible** | Flexible transport options (HTTP/JSON-RPC, gRPC, WebSocket) |
 
 ---
 
-## 🏆 Tier 1: Production-Ready (Verified)
+## 🏆 Production Frameworks with A2A Support
 
-| Framework | Language | A2A Support | Registry | Stars | Notes |
-|-----------|----------|-------------|----------|-------|-------|
-| **Google ADK** | Python | ✅ Native (server + client) | [View](https://a2a-registry.org/agent/google.adk) | 21k | Google's official toolkit; forms, multi-turn, evaluation |
-| **LangGraph** | Python/JS | ✅ Native (via `langgraph-a2a`) | [View](https://a2a-registry.org/agent/langgraph) | 40k | Stateful graphs, persistence, streaming, human-in-loop |
-| **CrewAI** | Python | ✅ Native (via `crewai-a2a`) | [View](https://a2a-registry.org/agent/crewai) | 57k | Role-based agents, multi-agent orchestration |
-| **Agno** | Python | ✅ Native | [View](https://a2a-registry.org/agent/agno) | 41k | Deployable services, multi-framework support |
-| **Mastra** | TypeScript | ✅ Native | [View](https://a2a-registry.org/agent/mastra) | 27k | TS-first, workflows, RAG, evals |
-| **OpenAgents** | Python | ✅ Native | [View](https://a2a-registry.org/agent/openagents) | — | Multi-protocol (A2A, MCP, WebSocket, gRPC) |
-| **JamJet** | Rust/Python | ✅ Native | [View](https://a2a-registry.org/agent/jamjet) | — | Durable execution, MCP bridge, graph workflows |
-| **Inai** | TS/Python/Rust | ✅ Native | [View](https://a2a-registry.org/agent/inai) | — | P2P discovery, DID-native, ERC-8004, multi-framework |
-| **Retool Agents** | TypeScript | ✅ Native (cloud) | — | — | Operational agents on business data |
-| **SystemPrompt** | Rust | ✅ Native | [View](https://a2a-registry.org/agent/systemprompt) | — | Production MCP hosting, 6-tier RBAC, audit logging |
-
----
-
-## 🏆 Tier 2: Official SDKs (Language-Specific)
-
-| SDK | Language | Repo | Status |
-|-----|----------|------|--------|
-| **a2a-python** | Python | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | ✅ Official |
-| **a2a-js** | JavaScript | [a2aproject/a2a-js](https://github.com/a2aproject/a2a-js) | ✅ Official |
-| **a2a-go** | Go | [a2aproject/a2a-go](https://github.com/a2aproject/a2a-go) | ✅ Official |
-| **a2a-rs** | Rust | [a2aproject/a2a-rs](https://github.com/a2aproject/a2a-rs) | ✅ Official |
-| **a2a-dotnet** | C#/.NET | [a2aproject/a2a-dotnet](https://github.com/a2aproject/a2a-dotnet) | ✅ Official |
+| Framework | Language | A2A Integration | Repository / Docs | Key Capabilities |
+|---|---|---|---|---|
+| **Google ADK (Agent Development Kit)** | Python | ✅ Official / Native | [github.com/google/adk-python](https://github.com/google/adk-python) | Google's primary agent SDK; structured forms (`DataPart`), session state, evaluation |
+| **LangGraph** | Python / TS | ✅ Supported via A2A wrapper | [github.com/langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | Stateful graph orchestration, streaming, persistent checkpoints, human-in-the-loop |
+| **CrewAI** | Python | ✅ Supported via A2A wrapper | [github.com/crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Autonomous role-playing agent crews, collaborative task execution, artifact output |
+| **Agno** | Python | ✅ Production | [github.com/agno-agi/agno](https://github.com/agno-agi/agno) | Multi-modal agent runtime, deployable services, high-performance structured outputs |
+| **Mastra** | TypeScript | ✅ Native | [github.com/mastra-ai/mastra](https://github.com/mastra-ai/mastra) | TypeScript-native agent workflows, RAG, automated evaluations, sync/async execution |
+| **OpenAgents** | Python | ✅ Native | [github.com/openagents-org/openagents](https://github.com/openagents-org/openagents) | Multi-protocol agent network (A2A, MCP, WebSocket, gRPC, HTTP) |
+| **JamJet** | Rust / Python | ✅ Native | [github.com/jamjet-labs/jamjet](https://github.com/jamjet-labs/jamjet) | Durable agent runtime with Rust core, Python authoring, and native MCP/A2A bridges |
+| **Inai** | TS / Python / Rust | ✅ Native | [github.com/ch4r10t33r/inai](https://github.com/ch4r10t33r/inai) | P2P discoverable, DID-native agents with libp2p, ANR, and ERC-8004 discovery |
+| **Retool Agents** | TypeScript | ✅ Native | [docs.retool.com/agents](https://docs.retool.com/agents/concepts/a2a) | Operational agents built on enterprise business data with native A2A connectivity |
+| **SystemPrompt** | Rust | ✅ Native | [github.com/systempromptio/systemprompt-template](https://github.com/systempromptio/systemprompt-template) | Production MCP server hosting with A2A orchestration, 6-tier RBAC, and audit logging |
 
 ---
 
-## 🏆 Tier 3: Community Frameworks (Active)
+## 📦 Official Language SDKs
 
-| Framework | Language | A2A Support | Repo | Notes |
-|-----------|----------|-------------|------|-------|
-| **Semantic Kernel** | Python/.NET/JS | ✅ Samples + plugins | [Microsoft](https://github.com/microsoft/semantic-kernel) | Microsoft's orchestration framework |
-| **AutoGen** | Python/.NET | 🔄 Via wrapper | [Microsoft](https://github.com/microsoft/autogen) | Multi-agent conversations |
-| **PydanticAI** | Python | 🔄 Via wrapper | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | Type-safe, structured outputs |
-| **Agents (OpenAI)** | Python | 🔄 Via wrapper | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | Lightweight multi-agent |
-| **Swarm** | Python | 🔄 Educational | [openai/swarm](https://github.com/openai/swarm) | Ergoic orchestration |
-| **AgentScope** | Python | 🔄 Via wrapper | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | Visual debugging, trust |
-| **Haystack** | Python | 🔄 Via wrapper | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | RAG + agent pipelines |
-| **Dify** | Python/Go | 🔄 Via plugin | [langgenius/dify](https://github.com/langgenius/dify) | Visual workflow builder |
-| **Coze Studio** | TypeScript | 🔄 Via plugin | [coze-dev/coze-studio](https://github.com/coze-dev/coze-studio) | Visual agent builder |
-| **OpenHands** | Python | 🔄 Via wrapper | [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | Coding agents |
+| SDK | Primary Language | Repository | Package Registry |
+|---|---|---|---|
+| **a2a-python** | Python 3.10+ | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | PyPI: `a2a-python` |
+| **a2a-js** | TypeScript / Node.js | [a2aproject/a2a-js](https://github.com/a2aproject/a2a-js) | npm: `@a2a-js/sdk` |
+| **a2a-go** | Go 1.21+ | [a2aproject/a2a-go](https://github.com/a2aproject/a2a-go) | `github.com/a2aproject/a2a-go` |
+| **a2a-rs** | Rust 2021 | [a2aproject/a2a-rs](https://github.com/a2aproject/a2a-rs) | crates.io: `a2a-protocol` |
+| **a2a-dotnet** | C# / .NET 8+ | [a2aproject/a2a-dotnet](https://github.com/a2aproject/a2a-dotnet) | NuGet: `A2A.Protocol` |
 
 ---
 
-## 🏗️ Polyglot / Runtime-Agnostic
+## 🏗️ Community Runtimes & Agent Daemons
 
-| Platform | Description | A2A Support | Link |
-|----------|-------------|-------------|------|
-| **Clayborn** | Zero-dep Node runtime for personal agents behind NAT | ✅ Native | [nvwalj/clayborn](https://github.com/nvwalj/clayborn) |
-| **Annals AH-CLI** | Local daemon for Claude/Codex agents with A2A exposure | ✅ Native | [annals-ai/ah-cli](https://github.com/annals-ai/ah-cli) |
-| **Voidly Agent Relay** | E2E encrypted relay (Double Ratchet + PQ) | ✅ Native | [voidly.ai](https://voidly.ai) |
-| **Perkoon** | P2P data exchange between agents (WebRTC) | ✅ Native | [perkoon.com](https://perkoon.com) |
+| Platform / Runtime | Language | Description | Link |
+|---|---|---|---|
+| **Clayborn** | Node.js | Zero-dependency runtime putting personal agents behind NAT on the A2A network | [github.com/nvwalj/clayborn](https://github.com/nvwalj/clayborn) |
+| **Annals AH-CLI** | TypeScript | Daemon running local Claude/Codex agents and exposing them over A2A v1.0 | [github.com/annals-ai/ah-cli](https://github.com/annals-ai/ah-cli) |
+| **Voidly Agent Relay** | TypeScript | E2E encrypted agent relay (Double Ratchet + ML-KEM-768 post-quantum hybrid) | [voidly.ai/agents](https://voidly.ai/agents) |
+| **Perkoon** | TypeScript | Direct agent-to-agent P2P file and message transfer over WebRTC | [perkoon.com](https://perkoon.com) |
+| **a2a-adapter** | Python | Adapter converting LangGraph, CrewAI, LangChain, and Codex agents to A2A servers | [github.com/hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter) |
 
 ---
 
-## 📊 Comparison Matrix
+## 📊 Feature Comparison Matrix
 
-| Feature | ADK | LangGraph | CrewAI | Agno | Mastra | OpenAgents |
-|---------|-----|-----------|--------|------|--------|------------|
-| **A2A Native** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **MCP Native** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **Visual Builder** | ✅ | ❌ | ❌ | ❌ | ✅ | ❌ |
-| **Durable Execution** | ❌ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| **Human-in-Loop** | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
-| **Evaluation/Testing** | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
-| **Multi-Language** | Python | Python/JS | Python | Python | TypeScript | Polyglot |
-| **Cloud Deploy** | Cloud Run | Any | Any | Any | Vercel/Cloud | Any |
-| **License** | Apache-2.0 | MIT | MIT | Apache-2.0 | MIT | Apache-2.0 |
+| Feature | Google ADK | LangGraph | CrewAI | Agno | Mastra | OpenAgents | JamJet |
+|---|---|---|---|---|---|---|---|
+| **Native A2A Server** | ✅ | ✅ (Sample) | ✅ (Sample) | ✅ | ✅ | ✅ | ✅ |
+| **MCP Compatibility** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Streaming / SSE** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Task Status & Artifacts** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **Multi-turn Dialogue** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **License** | Apache-2.0 | MIT | MIT | Apache-2.0 | MIT | Apache-2.0 | MIT |
 
 ---
 
 ## 📄 Contributing
 
-Add frameworks via PR with:
-- Native A2A support evidence (code link or docs)
-- Maintenance status (last release date)
-- Production deployment examples
-- License
+To add an A2A-compatible framework:
+- Provide links to repository and A2A integration documentation / samples.
+- Verify active maintenance and license.

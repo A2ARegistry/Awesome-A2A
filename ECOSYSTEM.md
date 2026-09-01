@@ -9,8 +9,7 @@
 | Bridge | Direction | Transport | Features | Repo |
 |--------|-----------|-----------|----------|------|
 | **a2a-adapter** | MCP → A2A (expose tools as skills) | HTTP/JSON-RPC | LangGraph, CrewAI, LangChain, Codex, Claude Code, Ollama | [hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter) |
-| **mcp-to-a2a** | MCP Manifest → A2A Agent Card | CLI + Library | Auto-generates skills from MCP tools | [a2aproject/mcp-to-a2a](https://github.com/a2aproject/mcp-to-a2a) |
-| **openapi-to-a2a** | OpenAPI 3.x → A2A Agent Card | CLI + Library | REST endpoints → A2A skills | [a2aproject/openapi-to-a2a](https://github.com/a2aproject/openapi-to-a2a) |
+| **A2A Card Studio Importers** | OpenAPI / MCP → A2A | Web Studio + API | Converts OpenAPI 3.x and MCP manifests directly into A2A v1.0 Agent Cards | [a2a-registry.org/tools/builder](https://www.a2a-registry.org/tools/builder) |
 | **Gatana** | MCP Gateway for A2A systems | Go | Access token trust, claim mapping | [gatana.ai](https://www.gatana.ai/) |
 | **distributed-a2a** | Registry + Router + MCP mgmt | Python | Registry service, routing client | [Barra-Technologies/distributed_a2a](https://github.com/Barra-Technologies/distributed_a2a) |
 | **Bindu** | Runtime wrapper: DID, OAuth2, x402, MCP | Python | Retries, observability, push notifications | [getbindu/Bindu](https://github.com/getbindu/Bindu) |

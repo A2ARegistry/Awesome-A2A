@@ -11,7 +11,7 @@ Every entry must satisfy **ALL** of the following:
 | Requirement | Verification Method |
 |-------------|---------------------|
 | **Live Agent Card** | Accessible at `https://domain/.well-known/agent-card.json` |
-| **Schema Valid** | Passes [A2A Validator](https://a2a-registry.org/tools/validator) (Tier 1: Schema) |
+| **Schema Valid** | Passes [A2A Validator](https://www.a2a-registry.org/tools/validator) (Tier 1: Schema) |
 | **Active Maintenance** | Commit/release within last 90 days |
 | **Verification** | At least one: ✅ DNS / ✅ ANS / ✅ GitHub / ✅ Claimed |
 | **Production-Ready** | Not a toy/demo; real users or documented deployment |
@@ -145,7 +145,7 @@ Every entry must satisfy **ALL** of the following:
 - [ ] ANS resolves (if claiming ANS)
 - [ ] GitHub org owns repo with card (if claiming GitHub)
 - [ ] Last commit < 90 days ago
-- [ ] Runs through [Validator](https://a2a-registry.org/tools/validator) with **0 errors**
+- [ ] Runs through [Validator](https://www.a2a-registry.org/tools/validator) with **0 errors**
 
 ---
 

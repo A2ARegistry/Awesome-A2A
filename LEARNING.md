@@ -1,112 +1,55 @@
 # 📖 Learning & Tutorials
 
-> Courses, workshops, certifications, deep-dives, and hands-on guides for A2A mastery.
+> Official documentation, runnable code samples, architecture guides, and technical tutorials for building on the A2A protocol.
 
 ---
 
-## 🎓 Official Learning Paths
+## 🎓 Official Learning Resources
 
-| Resource | Format | Level | Duration | Link |
-|----------|--------|-------|----------|------|
-| **A2A Technical Documentation** | Interactive docs | Beginner → Advanced | Self-paced | [a2aproject.github.io/A2A](https://a2aproject.github.io/A2A/#/documentation) |
-| **Official Samples Repo** | Runnable code | Beginner → Intermediate | 1-4 hrs each | [a2aproject/a2a-samples](https://github.com/a2aproject/a2a-samples) |
-| **Google Developers Blog: A2A Announcement** | Article | Beginner | 15 min | [developers.googleblog.com](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) |
-| **A2A Protocol v1.0 Release Notes** | Changelog | Intermediate | 30 min | [v1.0.0 Release](https://github.com/a2aproject/A2A/releases/tag/v1.0.0) |
-
----
-
-## 🏗️ Framework-Specific Tutorials
-
-| Framework | Tutorial | Format | Link |
-|-----------|----------|--------|------|
-| **Google ADK** | Build expense reimbursement agent | Code lab | [ADK Expense Reimbursement](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/adk_expense_reimbursement) |
-| **LangGraph** | Currency conversion with streaming | Code lab | [LangGraph Agent](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/langgraph) |
-| **CrewAI** | Image generation agent | Code lab | [CrewAI Agent](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/crewai) |
-| **Semantic Kernel** | Tool orchestration | Code lab | [SK Agent](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/semantickernel) |
-| **Genkit (JS/TS)** | Movie recommendation agent | Code lab | [Genkit Agent](https://github.com/a2aproject/a2a-samples/tree/main/samples/js/src/agents/movie-agent) |
-| **Spring Boot (Java)** | Multi-transport agent | Code lab | [Dice Agent](https://github.com/a2aproject/a2a-samples/tree/main/samples/java/agents/dice_agent_multi_transport) |
-| **Semantic Kernel (.NET)** | .NET AI integration | Code lab | [SK Demo](https://github.com/a2aproject/a2a-samples/tree/main/samples/dotnet/A2ASemanticKernelDemo) |
-| **Go** | Full client/server reference | Code lab | [Go Reference](https://github.com/a2aproject/a2a-samples/tree/main/samples/go) |
+| Resource | Publisher | Topics Covered | Link |
+|---|---|---|---|
+| **A2A Technical Documentation** | Google / A2A Project | Complete protocol spec: actors, transport, auth, Tasks, Messages, Artifacts, and Agent Cards | [a2aproject.github.io/A2A](https://a2aproject.github.io/A2A/#/documentation) |
+| **Official Samples Repository** | A2A Project | Runnable multi-language clients, servers, and framework integrations in Python, TypeScript, Java, Go, and .NET | [github.com/a2aproject/a2a-samples](https://github.com/a2aproject/a2a-samples) |
+| **A2A Protocol Announcement** | Google Developers Blog | Motivation, architecture overview, and initial launch partner ecosystem | [developers.googleblog.com](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/) |
+| **Announcing ADK for Java 1.0.0** | Google Developers Blog | Building enterprise A2A agents with Java ADK, Google Maps grounding, and human-in-the-loop workflows | [developers.googleblog.com](https://developers.googleblog.com/en/announcing-adk-for-java-100-building-the-future-of-ai-agents-in-java/) |
+| **Collaborative Agents Momentum** | Google Developers Blog | Real-world adoption, enterprise deployment patterns, and multi-agent coordination | [developers.googleblog.com](https://developers.googleblog.com/how-a2a-is-building-a-world-of-collaborative-agents/) |
+| **A2A v1.0.0 Release Notes** | A2A Project | Stable milestone specification release notes, breaking changes, and conformance tests | [GitHub Release](https://github.com/a2aproject/A2A/releases/tag/v1.0.0) |
 
 ---
 
-## 🛠️ Tooling Workshops
+## 🏗️ Official Framework Samples & Code Labs
 
-| Workshop | Tool | Outcome | Link |
-|----------|------|---------|------|
-| **Build Your First Agent Card** | Card Builder | Valid `agent-card.json` + Hosting | [tools/builder](https://a2a-registry.org/tools/builder) |
-| **Validate Any Agent Card** | Validator | 4-tier validation report | [tools/validator](https://a2a-registry.org/tools/validator) |
-| **OpenAPI → A2A in 5 Minutes** | Converter | A2A server from OpenAPI | [openapi-to-a2a](https://github.com/a2aproject/openapi-to-a2a) |
-| **MCP → A2A Bridge** | MCP Adapter | Expose MCP tools as A2A skills | [mcp-to-a2a](https://github.com/a2aproject/mcp-to-a2a) |
-| **Deploy to Cloudflare Workers** | Deploy Template | Edge-hosted A2A server | [cloudflare-template](https://github.com/a2aproject/a2a-cloudflare-template) |
+All samples below are directly runnable from the official [a2a-samples](https://github.com/a2aproject/a2a-samples) repository:
 
----
-
-## 🏫 Structured Courses & Certifications
-
-| Course | Provider | Format | Certification | Link |
-|--------|----------|--------|---------------|------|
-| **A2A Protocol Fundamentals** | A2A Registry | Self-paced, 4 hrs | ✅ Certificate | [academy.a2a-registry.org](https://academy.a2a-registry.org) |
-| **Building Production A2A Agents** | A2A Registry | Cohort, 2 weeks | ✅ Certificate | [academy.a2a-registry.org/pro](https://academy.a2a-registry.org/pro) |
-| **A2A Security & Enterprise Patterns** | A2A Registry | Self-paced, 3 hrs | ✅ Badge | [academy.a2a-registry.org/security](https://academy.a2a-registry.org/security) |
-| **Agent Interoperability Workshop** | Google Cloud | Live workshop | — | [cloud.google.com/vertex-ai](https://cloud.google.com/vertex-ai) |
+| Framework | Language | Demonstrated Concepts | Sample Code Link |
+|---|---|---|---|
+| **Hello World Scaffold** | Python | Minimal single-turn A2A agent server | [helloworld](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/helloworld) |
+| **Google ADK** | Python | Multi-turn expense reimbursement agent with forms (`DataPart`) | [adk_expense_reimbursement](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/adk_expense_reimbursement) |
+| **LangGraph** | Python | Multi-turn dialogue orchestration, real-time streaming, and tool execution | [langgraph](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/langgraph) |
+| **CrewAI** | Python | Multi-role collaboration with file artifacts output | [crewai](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/crewai) |
+| **Semantic Kernel** | Python | Semantic Kernel tool orchestration over A2A | [semantickernel](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/semantickernel) |
+| **Genkit** | TypeScript | Movie recommendation conversational agent and client | [movie-agent](https://github.com/a2aproject/a2a-samples/tree/main/samples/js/src/agents/movie-agent) |
+| **Spring Boot** | Java | Multi-transport agent (HTTP / gRPC) with OAuth2 security | [dice_agent_multi_transport](https://github.com/a2aproject/a2a-samples/tree/main/samples/java/agents/dice_agent_multi_transport) |
+| **Semantic Kernel (.NET)** | C# / .NET | .NET AI tool integration and CLI host | [A2ASemanticKernelDemo](https://github.com/a2aproject/a2a-samples/tree/main/samples/dotnet/A2ASemanticKernelDemo) |
+| **Go Reference Server** | Go | Complete A2A server and client implementation | [samples/go](https://github.com/a2aproject/a2a-samples/tree/main/samples/go) |
 
 ---
 
-## 📚 Deep-Dive Articles & Guides
+## 📚 Global A2A Registry Architecture & Migration Guides
 
-| Topic | Article | Author | Link |
-|-------|---------|--------|------|
-| **Agent Card Design Patterns** | Structuring skills, parts, auth | A2A Registry | [blog.a2a-registry.org/card-design](https://blog.a2a-registry.org/card-design) |
-| **A2A vs MCP: When to Use Which** | Protocol comparison | A2A Registry | [blog.a2a-registry.org/a2a-vs-mcp](https://blog.a2a-registry.org/a2a-vs-mcp) |
-| **Streaming & SSE in A2A** | Long-running tasks, artifacts | A2A Registry | [blog.a2a-registry.org/streaming](https://blog.a2a-registry.org/streaming) |
-| **JWS Signing for Agent Cards** | Key gen, signing, verification | A2A Registry | [blog.a2a-registry.org/jws-signing](https://blog.a2a-registry.org/jws-signing) |
-| **DNS Verification Walkthrough** | `_a2a` TXT setup | A2A Registry | [blog.a2a-registry.org/dns-verification](https://blog.a2a-registry.org/dns-verification) |
-| **x402 Payments Integration** | Pay-per-task A2A skills | A2A Registry | [blog.a2a-registry.org/x402](https://blog.a2a-registry.org/x402) |
-| **MCP ↔ A2A Bridge Patterns** | Adapter patterns | A2A Registry | [blog.a2a-registry.org/mcp-bridge](https://blog.a2a-registry.org/mcp-bridge) |
-
----
-
-## 🎥 Video Tutorials & Talks
-
-| Title | Event/Channel | Duration | Link |
-|-------|---------------|----------|------|
-| **A2A: A New Era of Agent Interoperability** | Google I/O 2024 | 35 min | [YouTube](https://youtube.com/watch?v=...) |
-| **Building Multi-Agent Systems with A2A** | Google Cloud Next | 45 min | [YouTube](https://youtube.com/watch?v=...) |
-| **A2A Protocol Deep Dive** | A2A Registry Office Hours | 60 min | [YouTube](https://youtube.com/@a2aregistry) |
-| **From OpenAPI to A2A in Minutes** | A2A Registry Workshop | 20 min | [YouTube](https://youtube.com/@a2aregistry) |
-| **Securing A2A with JWS & DNS** | A2A Registry Security Series | 30 min | [YouTube](https://youtube.com/@a2aregistry) |
+| Guide | Description | Link |
+|---|---|---|
+| **A2A v1.0 Specification Guide** | Comprehensive breakdown of `supportedInterfaces[]`, `capabilities`, `skills[].tags`, and MIME mode conventions | [resources/spec](https://www.a2a-registry.org/resources/spec) |
+| **Agent Card Migration (v0.3 ➔ v1.0)** | How to migrate legacy flat `url` and `inputSchema` cards to standard A2A v1.0 multi-interface manifests | [resources/a2a-guide](https://www.a2a-registry.org/resources/a2a-guide) |
+| **Package Naming & Identity** | Reverse-DNS naming conventions (`com.company.agent`), domain binding, and collision prevention | [resources/guide/naming](https://www.a2a-registry.org/resources/guide/naming) |
+| **Decentralized Discovery API** | How client agents invoke `POST /a2a/discover` to dynamically locate peer agents by task semantics | [resources/guide/api](https://www.a2a-registry.org/resources/guide/api) |
+| **Agent Verification & Trust** | How DNS TXT challenge records (`_a2a.domain`) and GoDaddy ANS verify agent ownership | [resources/guide/visibility](https://www.a2a-registry.org/resources/guide/visibility) |
+| **Registry Insights & Articles** | Deep-dives into agent-to-agent economics, micropayments, and decentralized orchestration | [resources/insights](https://www.a2a-registry.org/resources/insights) |
 
 ---
 
-## 🧪 Hands-On Labs (Free)
+## 🛠️ Interactive Tool Tutorials
 
-| Lab | Platform | Prerequisites | Link |
-|-----|----------|---------------|------|
-| **Hello World A2A Agent (Python)** | GitHub Codespaces | Python 3.10+ | [Lab](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/helloworld) |
-| **Hello World A2A Agent (TypeScript)** | GitHub Codespaces | Node 18+ | [Lab](https://github.com/a2aproject/a2a-samples/tree/main/samples/js/client) |
-| **Hello World A2A Agent (Go)** | Local / Codespaces | Go 1.21+ | [Lab](https://github.com/a2aproject/a2a-samples/tree/main/samples/go) |
-| **Multi-Agent Travel Planner** | GitHub Codespaces | Python, ADK | [Lab](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/travel_planner_agent) |
-| **A2A + MCP Integration** | GitHub Codespaces | Python, MCP | [Lab](https://github.com/a2aproject/a2a-samples/tree/main/samples/python/agents/a2a_mcp) |
-
----
-
-## 📋 Quick Reference Cards
-
-| Card | Format | Link |
-|------|--------|------|
-| **A2A Protocol Cheat Sheet** | PDF | [cheatsheet.pdf](https://a2a-registry.org/assets/a2a-cheatsheet.pdf) |
-| **Agent Card Schema Quick Ref** | Markdown | [SCHEMA.md](https://github.com/a2aproject/A2A/blob/main/specification/json/agent-card.json) |
-| **JWS Signing Commands** | Bash/Zsh | [signing.sh](https://github.com/a2aproject/a2a-samples/tree/main/scripts/sign-agent-card.sh) |
-| **DNS TXT Setup Commands** | Bash/Zsh | [dns-setup.sh](https://github.com/a2aproject/a2a-samples/tree/main/scripts/dns-txt-setup.sh) |
-
----
-
-## 📄 Contributing
-
-Add learning resources via PR with:
-- Target audience (Beginner / Intermediate / Advanced)
-- Format (Article / Video / Course / Lab)
-- Prerequisites
-- Time to complete
-- Link to runnable code (if applicable)
+- **[Creating an Agent Card with Studio](https://www.a2a-registry.org/tools/builder)**: Use visual forms, AI generation, or import existing OpenAPI/MCP definitions.
+- **[Diagnosing Manifest Errors with Validator](https://www.a2a-registry.org/tools/validator)**: Live testing against 4 tiers of validation with automatic error fixing.
+- **[Hosting Your Agent Card](https://www.a2a-registry.org/tools/builder/hosting)**: Serving `/.well-known/agent-card.json` from Next.js, Cloudflare Workers, FastAPI, or Express.js.

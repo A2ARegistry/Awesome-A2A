@@ -1,129 +1,90 @@
 # 🛠️ Developer Tools & SDKs
 
-> SDKs, CLIs, validators, generators, debuggers, and hosting utilities for A2A development.
+> Complete catalog of official SDKs, community client/server libraries, validators, and CLI utilities for the A2A protocol.
 
 ---
 
-## 📦 Official SDKs (Tier 1)
+## 📦 Official A2A SDKs
 
-| SDK | Language | Repo | Package | A2A Version |
-|-----|----------|------|---------|-------------|
-| **a2a-python** | Python | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | `a2a-python` | 1.0 |
-| **a2a-js** | JavaScript | [a2aproject/a2a-js](https://github.com/a2aproject/a2a-js) | `@a2a-js/sdk` | 1.0 |
-| **a2a-go** | Go | [a2aproject/a2a-go](https://github.com/a2aproject/a2a-go) | `github.com/a2aproject/a2a-go` | 1.0 |
-| **a2a-rs** | Rust | [a2aproject/a2a-rs](https://github.com/a2aproject/a2a-rs) | `a2a-protocol` (crates.io) | 1.0 |
-| **a2a-dotnet** | C#/.NET | [a2aproject/a2a-dotnet](https://github.com/a2aproject/a2a-dotnet) | `A2A.Protocol` (NuGet) | 1.0 |
+Maintained under the official [a2aproject](https://github.com/a2aproject) organization:
 
----
-
-## 🛠️ Registry-Native Tools (Promoted)
-
-| Tool | Purpose | Language | Link |
-|------|---------|----------|------|
-| **A2A Card Builder** | Visual editor, AI generation, validation, hosting | TypeScript | [tools/builder](https://a2a-registry.org/tools/builder) |
-| **A2A Validator** | 4-tier validation (Schema, Network, Discovery, Trust) | TypeScript/Rust | [tools/validator](https://a2a-registry.org/tools/validator) |
-| **Meta Agent Playground** | Multi-agent orchestration, discovery | TypeScript | [playground](https://a2a-registry.org/playground) |
-| **Agent Card Hosting** | Free `/.well-known/agent-card.json` hosting | TypeScript | [hosting](https://a2a-registry.org/tools/builder/hosting) |
-| **CLI Validator** | `npx @a2a-validate/validate` | Node.js | [npm](https://www.npmjs.com/package/@a2a-validate/validate) |
+| SDK | Language | Repository | Package Name | Status |
+|---|---|---|---|---|
+| **a2a-python** | Python | [a2aproject/a2a-python](https://github.com/a2aproject/a2a-python) | `a2a-python` (PyPI) | ✅ Official v1.0 |
+| **a2a-js** | JavaScript / TypeScript | [a2aproject/a2a-js](https://github.com/a2aproject/a2a-js) | `@a2a-js/sdk` (npm) | ✅ Official v1.0 |
+| **a2a-go** | Go | [a2aproject/a2a-go](https://github.com/a2aproject/a2a-go) | `github.com/a2aproject/a2a-go` | ✅ Official v1.0 |
+| **a2a-rs** | Rust | [a2aproject/a2a-rs](https://github.com/a2aproject/a2a-rs) | `a2a-protocol` (crates.io) | ✅ Official v1.0 |
+| **a2a-dotnet** | C# / .NET | [a2aproject/a2a-dotnet](https://github.com/a2aproject/a2a-dotnet) | `A2A.Protocol` (NuGet) | ✅ Official v1.0 |
 
 ---
 
-## 🧪 Validation & Testing
+## 🛠️ Global A2A Registry Developer Tools
 
-| Tool | Type | Language | Repo | Features |
-|------|------|----------|------|----------|
-| **a2a-validate** | CLI + Library | Node.js | [packages/a2a-validate](https://github.com/A2ARegistry/registry/tree/main/packages/a2a-validate) | Schema, v0.3 detection, JSON-LD |
-| **A2A Inspector** | Web UI | TypeScript | [a2aproject/a2a-inspector](https://github.com/a2aproject/a2a-inspector) | Live task inspection, SSE viewer |
-| **Mock A2A Server** | Test Double | Python | [a2aproject/a2a-mock](https://github.com/a2aproject/a2a-mock) | Deterministic responses, chaos modes |
+Free developer tools provided by the [Global A2A Registry](https://www.a2a-registry.org):
 
----
-
-## 🏗️ Code Generators & Scaffolding
-
-| Tool | Input | Output | Language | Repo |
-|------|-------|--------|----------|------|
-| **Agent Card Generator** | OpenAPI / MCP / Description | `agent-card.json` + Server scaffold | Multi | [tools/card-generator](https://a2a-registry.org/tools/builder) |
-| **OpenAPI → A2A** | OpenAPI 3.x Spec | A2A Agent Card + Server | Python/TS | [a2aproject/openapi-to-a2a](https://github.com/a2aproject/openapi-to-a2a) |
-| **MCP → A2A** | MCP Manifest | A2A Agent Card + Server | Python/TS | [a2aproject/mcp-to-a2a](https://github.com/a2aproject/mcp-to-a2a) |
-| **a2a-init** | Interactive CLI | Full project scaffold | Multi | [a2aproject/a2a-init](https://github.com/a2aproject/a2a-init) |
+| Tool | Purpose | Description | Link |
+|---|---|---|---|
+| **A2A Card Builder & Studio** | Visual Authoring | Interactive visual form builder, bi-directional JSON editor, AI draft generator, OpenAPI & MCP import converters | [tools/builder](https://www.a2a-registry.org/tools/builder) |
+| **A2A 4-Tier Validator** | Conformance Testing | Validates against A2A v1.0 schema, checks CORS/MIME headers, scores natural language search prompts, and validates JWS signatures & DNS TXT | [tools/validator](https://www.a2a-registry.org/tools/validator) |
+| **Agent Deployment Snippet Generator** | Code Scaffolding | Ready-to-copy route handlers serving `/.well-known/agent-card.json` for Next.js, Cloudflare Workers, FastAPI, Express, and Nginx | [tools/builder](https://www.a2a-registry.org/tools/builder) |
+| **Agent Registration & Verification** | Global Indexing | Real-time URL validation and DNS `_a2a.domain` cryptographic challenge verification for global discovery | [submit](https://www.a2a-registry.org/submit) |
+| **Multi-Agent Playground** | Orchestration Sandbox | Test live discovery, message routing, and multi-turn agent conversations | [playground](https://www.a2a-registry.org/playground) |
 
 ---
 
-## 🧰 Community SDKs & Libraries (Tier 2)
+## 🧰 Community SDKs & Libraries by Language
 
-| SDK | Language | Repo | Notes |
-|-----|----------|------|-------|
-| **a2a-adapter** | Python | [hybroai/a2a-adapter](https://github.com/hybroai/a2a-adapter) | Converts LangGraph, CrewAI, LangChain, Codex, etc. → A2A |
-| **distributed-a2a** | Python | [Barra-Technologies/distributed_a2a](https://github.com/Barra-Technologies/distributed_a2a) | Registry, router, MCP mgmt |
-| **fasta2a** | Python | [datalayer/fasta2a](https://github.com/datalayer/fasta2a) | ASGI server, pluggable storage/broker |
-| **python-a2a** | Python | [themanojdesai/python-a2a](https://github.com/themanojdesai/python-a2a) | Easy-to-use wrapper |
-| **A2AServer** | Python | [johnson7788/A2AServer](https://github.com/johnson7788/A2AServer) | MCP integration |
-| **a2a_rs (EmilLindfors)** | Rust | [EmilLindfors/a2a-rs](https://github.com/EmilLindfors/a2a-rs) | Hexagonal architecture |
-| **ra2a** | Rust | [qntx/ra2a](https://github.com/qntx/ra2a) | Pluggable storage, OAuth2, OTEL |
-| **jamjet-a2a** | Rust | [jamjet-labs/jamjet-a2a](https://github.com/jamjet-labs/jamjet-a2a) | TCK conformant, coordinator routing |
-| **a2a-rust (tomtom215)** | Rust | [tomtom215/a2a-rust](https://github.com/tomtom215/a2a-rust) | Quad transport, JWS signing |
-| **turul-a2a** | Rust | [aussierobots/turul-a2a](https://github.com/aussierobots/turul-a2a) | Proto-first, Lambda support |
-| **awaken** | Rust | [awakenworks/awaken](https://github.com/awakenworks/awaken) | AI SDK + CopilotKit + A2A + MCP |
-| **a2a-go (trpc-group)** | Go | [trpc-group/trpc-a2a-go](https://github.com/trpc-group/trpc-a2a-go) | tRPC integration, session mgmt |
-| **a2a-go (a2aserver)** | Go | [a2aserver/a2a-go](https://github.com/a2aserver/a2a-go) | Server-focused |
-| **a2a-go (yeeaiclub)** | Go | [yeeaiclub/a2a-go](https://github.com/yeeaiclub/a2a-go) | Middleware, auth |
-| **agent-sdk-go** | Go | [agenticenv/agent-sdk-go](https://github.com/agenticenv/agent-sdk-go) | Temporal workflows, durable |
-| **a2a-dotnet (neuroglia)** | C# | [neuroglia-io/a2a-net](https://github.com/neuroglia-io/a2a-net) | Secure, interoperable |
-| **a2adotnet** | C# | [azixaka/a2adotnet](https://github.com/azixaka/a2adotnet) | Clean implementation |
-| **a2a-js (DracoBlue)** | TypeScript | [DracoBlue/a2a-ai-provider](https://github.com/DracoBlue/a2a-ai-provider) | Vercel AI SDK provider |
-| **nestjs-a2a** | TypeScript | [thestupd/nestjs-a2a](https://github.com/thestupd/nestjs-a2a) | NestJS module |
-| **artinet-sdk** | TypeScript | [the-artinet-project/artinet-sdk](https://github.com/the-artinet-project/artinet-sdk) | DX-focused, production-ready |
-| **a2a-ruby** | Ruby | [wilsonsilva/a2a](https://github.com/wilsonsilva/a2a) | RubyGem, serialization/validation |
-| **llm.rb A2A** | Ruby | [llmrb/llm.rb](https://github.com/llmrb/llm.rb) | Remote skills as local tools |
-| **agent2agent (Ruby)** | Ruby | [general-intelligence-systems/agent2agent](https://github.com/general-intelligence-systems/agent2agent) | Full SDK, Falcon+Async, 47 types |
-| **a2a-cpp** | C++ | [MisterVVP/a2a-cpp](https://github.com/MisterVVP/a2a-cpp) | C++20, multi-transport |
-| **agent-protocol** | C++ | [openJiuwen-ai/agent-protocol](https://github.com/openJiuwen-ai/agent-protocol) | A2A + MCP |
-| **mcp-lisp** | Common Lisp | [jsulmont/mcp-lisp](https://github.com/jsulmont/mcp-lisp) | MCP + partial A2A, 438 tests |
+### 🐍 Python
+- **[a2a-adapter](https://github.com/hybroai/a2a-adapter)** by `@hybroai` — Converts agents built with n8n, LangGraph, CrewAI, LangChain, Claude Code, Codex, or Ollama into A2A-compatible servers with auto-generated Agent Cards. (PyPI: `a2a-adapter`)
+- **[distributed-a2a](https://github.com/Barra-Technologies/distributed_a2a)** by `@Barra-Technologies` — Library for building and orchestrating A2A agents with registry service, routing client, and MCP management. (PyPI: `distributed-a2a`)
+- **[fasta2a](https://github.com/datalayer/fasta2a)** by `@datalayer` — Framework-agnostic ASGI server library for exposing agents via A2A with pluggable storage and broker backends.
+- **[a2a_min](https://github.com/pacingola/a2a_min)** by `@pacingola` — Minimalistic Python SDK for lightweight A2A client and server communication.
+- **[python-a2a](https://github.com/themanojdesai/python-a2a)** by `@themanojdesai` — Easy-to-use Python library for implementing the A2A protocol.
+- **[legion-a2a](https://github.com/TheRaLabs/legion-a2a)** by `@TheRaLabs` — Type-safe Python implementation featuring both Pydantic v2 and dataclass models.
+- **[A2AServer](https://github.com/johnson7788/A2AServer)** by `@johnson7788` — Python server implementation of A2A with built-in MCP tool integration.
+- **[Bindu](https://github.com/getbindu/Bindu)** by `@getbindu` — Production agent runtime wrapping LangChain, CrewAI, or Agno with `bindufy()` to add A2A, DID identity, OAuth2, and x402 payments.
 
----
+### 🦀 Rust
+- **[ra2a](https://github.com/qntx/ra2a)** by `@qntx` — Comprehensive Rust SDK for A2A v1.0 supporting all 12 JSON-RPC methods, gRPC/SSE streaming, Axum handlers, and PostgreSQL/MySQL/SQLite persistence.
+- **[jamjet-a2a](https://github.com/jamjet-labs/jamjet-a2a)** by `@jamjet-labs` — Standalone TCK-conformant Rust SDK for A2A v1.0 with coordinator routing and MCP bridge.
+- **[a2a-rust](https://github.com/tomtom215/a2a-rust)** by `@tomtom215` — Quad-transport (JSON-RPC/REST/WebSocket/gRPC) SDK with JWS ES256 card signing. (crates.io: `a2a-protocol-sdk`)
+- **[turul-a2a](https://github.com/aussierobots/turul-a2a)** by `@aussierobots` — Proto-first Rust SDK with AWS Lambda, SQLite, PostgreSQL, and DynamoDB storage backends.
+- **[awaken](https://github.com/awakenworks/awaken)** by `@awakenworks` — Agent runtime serving AI SDK, CopilotKit, A2A, and MCP concurrently from one backend.
+- **[a2a-rs (EmilLindfors)](https://github.com/EmilLindfors/a2a-rs)** by `@EmilLindfors` — Idiomatic Rust implementation following hexagonal architecture with HTTP and WebSocket transports.
 
-## 🔧 CLI & Debugging Tools
+### 🐹 Go
+- **[trpc-a2a-go](https://github.com/trpc-group/trpc-a2a-go)** by `@trpc-group` — Production Go implementation by Tencent tRPC team with streaming responses, session management, and JWT/OAuth2 auth.
+- **[a2a-go (yeeaiclub)](https://github.com/yeeaiclub/a2a-go)** by `@yeeaiclub` — Full protocol implementation in Go with middleware and auth support.
+- **[agent-sdk-go](https://github.com/agenticenv/agent-sdk-go)** by `@agenticenv` — Production-grade Go SDK for durable AI agents built on Temporal workflows with first-class A2A support.
+- **[a2a-go (a2aserver)](https://github.com/a2aserver/a2a-go)** by `@a2aserver` — Go library for implementing A2A server endpoints.
 
-| Tool | Purpose | Language | Install |
-|------|---------|----------|---------|
-| **a2a-cli** | Discover, invoke, inspect agents | Go | `go install github.com/a2aproject/a2a-go/cmd/a2a-cli@latest` |
-| **a2a-probe** | Health check + Agent Card fetch | Rust | `cargo install a2a-probe` |
-| **a2a-tunnel** | Localhost → public HTTPS for dev | Rust | `cargo install a2a-tunnel` |
-| **a2a-lint** | Agent Card best practices | Python | `pip install a2a-lint` |
+### 📇 JavaScript / TypeScript
+- **[a2a-ai-provider](https://github.com/DracoBlue/a2a-ai-provider)** by `@DracoBlue` — Community A2A provider for the Vercel AI SDK (`generateText`, `streamText`).
+- **[artinet-sdk](https://github.com/the-artinet-project/artinet-sdk)** by `@the-artinet-project` — TypeScript A2A server/client SDK focused on production reliability and DX.
+- **[nestjs-a2a](https://github.com/thestupd/nestjs-a2a)** by `@thestupd` — Module for integrating A2A protocol into NestJS enterprise backends.
+- **[ucp-js-sdk](https://github.com/OmnixHQ/ucp-js-sdk)** by `@OmnixHQ` — Runtime-validated Zod schemas and TypeScript types for Universal Commerce Protocol with A2A transport bindings. (npm: `@omnixhq/ucp-js-sdk`)
 
----
+### 💎 Ruby
+- **[agent2agent](https://github.com/general-intelligence-systems/agent2agent)** by `@general-intelligence-systems` — Full-featured Ruby SDK built on Falcon + Async for fiber-based concurrency with JSON-RPC and REST bindings. (RubyGems: `agent2agent`)
+- **[a2a (Ruby)](https://github.com/wilsonsilva/a2a)** by `@wilsonsilva` — Ruby gem providing A2A data structures, validation, and serialization. (RubyGems: `a2a`)
+- **[llm.rb](https://github.com/llmrb/llm.rb)** by `@llmrb` — AI runtime with `LLM::A2A` letting agents consume remote A2A skills as local tools.
 
-## 🌐 Hosting & Deployment Helpers
+### 🔷 C# / .NET
+- **[a2a-net](https://github.com/neuroglia-io/a2a-net)** by `@neuroglia-io` — .NET implementation for interoperable agent communication across enterprise frameworks.
+- **[a2adotnet](https://github.com/azixaka/a2adotnet)** by `@azixaka` — C# / .NET implementation of the A2A protocol.
 
-| Service | Purpose | Free Tier | Link |
-|---------|---------|-----------|------|
-| **A2A Registry Hosting** | `/.well-known/agent-card.json` + DNS verification | ✅ Unlimited | [a2a-registry.org/tools/builder/hosting](https://a2a-registry.org/tools/builder/hosting) |
-| **GitHub Pages** | Static Agent Card hosting | ✅ | [Guide](https://a2a-registry.org/docs/hosting-github-pages) |
-| **Cloudflare Workers** | Edge runtime for A2A servers | ✅ 100k req/day | [Template](https://github.com/a2aproject/a2a-cloudflare-template) |
-| **Vercel** | Serverless A2A endpoints | ✅ | [Template](https://github.com/a2aproject/a2a-vercel-template) |
-| **Railway / Render / Fly.io** | Container deploy | Free tier | [Templates](https://github.com/a2aproject/a2a-deploy-templates) |
+### ⚡ C++ & Other Languages
+- **[a2a-cpp](https://github.com/MisterVVP/a2a-cpp)** by `@MisterVVP` — C++20 SDK with discovery, REST/JSON-RPC/gRPC transports, streaming, and CMake/vcpkg support.
+- **[agent-protocol](https://github.com/openJiuwen-ai/agent-protocol)** by `@openJiuwen-ai` — C++ SDK for Agent2Agent (A2A) and MCP protocols.
+- **[mcp-lisp](https://github.com/jsulmont/mcp-lisp)** by `@jsulmont` — Common Lisp SDK for MCP and A2A with REPL agent and multi-provider LLM support.
 
 ---
 
-## 📦 Utility Libraries
+## 🔧 CLI & Runtime Tools
 
-| Library | Purpose | Language | Repo |
-|---------|---------|----------|------|
-| **UCM JS SDK** | Universal Commerce Protocol types | TypeScript | [OmnixHQ/ucp-js-sdk](https://github.com/OmnixHQ/ucp-js-sdk) |
-| **legion-a2a** | Pydantic v2 + dataclass models | Python | [TheRaLabs/legion-a2a](https://github.com/TheRaLabs/legion-a2a) |
-| **a2a_min** | Minimal A2A client/server | Python | [pcingola/a2a_min](https://github.com/pcingola/a2a_min) |
-| **Bindu** | Runtime wrapper: DID, OAuth2, x402, observability | Python | [getbindu/Bindu](https://github.com/getbindu/Bindu) |
-| **Gatana** | MCP gateway for A2A systems | Go | [gatana.ai](https://www.gatana.ai/) |
-| **switchboard** | x402 transport for A2A | Python | [kcolbchain/switchboard](https://github.com/kcolbchain/switchboard) |
-
----
-
-## 📄 Contributing
-
-Add tools via PR with:
-- Category placement (SDK / CLI / Generator / Hosting / Utility)
-- Installation method
-- Language support
-- A2A version compatibility
-- License
-- Maintenance status
+| Tool | Language | Description | Link |
+|---|---|---|---|
+| **a2a-cli** | Go | Official command-line client for discovering, querying, and invoking A2A agents | [a2aproject/a2a-go](https://github.com/a2aproject/a2a-go) |
+| **ah-cli** | TypeScript | Local daemon running Claude/Codex agents and exposing them over A2A v1.0 | [annals-ai/ah-cli](https://github.com/annals-ai/ah-cli) |
+| **Inference Gateway CLI** | Go | CLI routing agentic AI requests with native A2A protocol support | [inference-gateway/cli](https://github.com/inference-gateway/cli) |
+| **Clayborn** | Node.js | Zero-dependency runtime hosting personal agents behind NAT onto A2A network | [nvwalj/clayborn](https://github.com/nvwalj/clayborn) |

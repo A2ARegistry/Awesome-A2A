@@ -1,6 +1,6 @@
 # Awesome A2A Verified [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated, verification-gated list of **production-ready** Agent2Agent (A2A) protocol resources — agents, servers, frameworks, tools, and infrastructure. Maintained by the [A2A Registry](https://a2a-registry.org) team.
+> A curated, verification-gated list of **production-ready** Agent2Agent (A2A) protocol resources — specifications, frameworks, verified agents, developer tools, identity layers, and infrastructure. Maintained by the [Global A2A Registry](https://www.a2a-registry.org) team.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![A2A Protocol v1.0](https://img.shields.io/badge/A2A-v1.0-blue.svg)](https://github.com/a2aproject/A2A/releases/tag/v1.0.0)
@@ -10,123 +10,86 @@
 
 ## 🎯 Why This List Exists
 
-The A2A ecosystem is growing fast, but **discoverability ≠ trust**. Most awesome lists aggregate everything. This one curates for **verification status, production readiness, and maintenance health** — so you can build on foundations that won't disappear next week.
+The A2A (Agent2Agent) ecosystem is expanding rapidly, but **discoverability without verification creates friction**. Many directories list proof-of-concept demos or unmaintained endpoints. 
 
-**Inclusion criteria:** Every entry must have a verifiable `Agent Card` at `/.well-known/agent-card.json`, pass schema validation, and demonstrate active maintenance (commits/releases within 90 days).
-
----
-
-## 📚 Categories
-
-| Category | Description | Count |
-|----------|-------------|-------|
-| [📋 Protocol & Specifications](PROTOCOL.md) | Core specs, extensions, JSON schemas, transport bindings | — |
-| [🏗️ Frameworks & Runtimes](FRAMEWORKS.md) | Agent frameworks with native A2A support | — |
-| [🤖 Verified Agents & Servers](AGENTS.md) | Production agents with live Agent Cards, categorized by domain | — |
-| [🛠️ Developer Tools & SDKs](TOOLS.md) | SDKs, CLIs, validators, generators, debuggers | — |
-| [🔐 Identity, Auth & Payments](IDENTITY.md) | DID, OIDC, x402, AP2, JWS, verification layers | — |
-| [📦 Registries & Discovery](REGISTRIES.md) | Agent registries, discovery protocols, marketplaces | — |
-| [📖 Learning & Tutorials](LEARNING.md) | Courses, workshops, certification, deep-dives | — |
-| [🌐 Ecosystem & Integrations](ECOSYSTEM.md) | MCP bridges, ANP, cross-protocol gateways, enterprise | — |
+This awesome list focuses strictly on **verified, production-ready, and actively maintained** resources:
+- **Verifiable identity**: Domain ownership, cryptographic signatures, or GoDaddy ANS handles.
+- **Protocol conformance**: Conforming to the Linux Foundation / Google A2A v1.0 specification.
+- **Production utility**: Real, usable tooling, SDKs, and agents that developers can build with today.
 
 ---
 
-## ⭐ Promoted from A2A Registry
+## 🚀 Promoted from Global A2A Registry
 
-> These entries are **native to our registry** — verified, indexed, and discoverable via `/public/featured` and `/browse`.
+The [Global A2A Registry](https://www.a2a-registry.org) provides the open discovery, verification, and developer tooling layer for the decentralized A2A agent economy.
 
-### 🏗️ Frameworks (Registry-Native)
+### 🛠️ Core Platform & Developer Tools
 
-| Framework | Language | Verification | Registry Link |
-|-----------|----------|--------------|---------------|
-| **A2A Registry Backend** | TypeScript/Rust | ✅ DNS + ANS | [View](https://a2a-registry.org/agent/registry.backend) |
-| **A2A Registry Portal** | Next.js/React | ✅ DNS + ANS | [View](https://a2a-registry.org/agent/registry.portal) |
-| **Card Builder** | TypeScript | ✅ DNS | [View](https://a2a-registry.org/tools/builder) |
-| **Validator** | TypeScript/Rust | ✅ DNS | [View](https://a2a-registry.org/tools/validator) |
-
-### 🤖 Verified Agents (Sample)
-
-| Agent | Category | Verification | Skills | Registry Link |
-|-------|----------|--------------|--------|---------------|
-| **Plato's Kallipolis Discovery** | Search & Discovery | ✅ DNS | Agent discovery, capability matching | [View](https://a2a-registry.org/agent/plato.kallipolis) |
-| **Currency Exchange** | Finance | ✅ DNS | FX conversion, historical rates | [View](https://a2a-registry.org/agent/org.example.forex) |
-| **Weather Utility** | Utilities | ✅ DNS | Forecasting, alerts, timezone | [View](https://a2a-registry.org/agent/org.example.weather) |
-
-> **Browse all verified agents →** [a2a-registry.org/browse](https://a2a-registry.org/browse?verified=true)
-
-### 🛠️ Tools (Registry-Native)
-
-| Tool | Purpose | Verification | Link |
-|------|---------|--------------|------|
-| **A2A Card Builder** | Visual + JSON editor, AI generation, validation | ✅ DNS | [tools/builder](https://a2a-registry.org/tools/builder) |
-| **A2A Validator** | 4-tier validation (Schema, Network, Discovery, Trust) | ✅ DNS | [tools/validator](https://a2a-registry.org/tools/validator) |
-| **Meta Agent Playground** | Multi-agent orchestration, A2A discovery | ✅ DNS | [playground](https://a2a-registry.org/playground) |
-| **Agent Card Hosting** | Free `/.well-known/agent-card.json` hosting | ✅ DNS | [hosting](https://a2a-registry.org/tools/builder/hosting) |
+| Tool / Service | Purpose | Key Features | Access |
+|---|---|---|---|
+| 🌐 **[Global Agent Directory](https://www.a2a-registry.org/browse)** | Global directory & discovery engine | Semantic vector search, DNS verification badges, category filtering, live agent status probes | [Browse Directory](https://www.a2a-registry.org/browse) |
+| 🏗️ **[A2A Card Builder & Studio](https://www.a2a-registry.org/tools/builder)** | Visual manifest authoring & studio | Visual form editor, bi-directional live JSON sync, AI Magic Draft, OpenAPI & MCP importers, deployment snippets | [Open Builder](https://www.a2a-registry.org/tools/builder) |
+| 🛡️ **[4-Tier Manifest Inspector & Validator](https://www.a2a-registry.org/tools/validator)** | Conformance testing & diagnostic suite | 4-tier engine (Tier 1: Schema, Tier 2: Network & CORS, Tier 3: Prompt Quality, Tier 4: JWS & DNS Trust), 0–100% readiness score, 1-click AI auto-fix | [Open Validator](https://www.a2a-registry.org/tools/validator) |
+| 🚀 **[Agent Ingest & Claim Engine](https://www.a2a-registry.org/submit)** | Listing submission & verification | Real-time URL probing, DNS `_a2a.domain` ownership validation, instant indexing into semantic search | [Submit Agent](https://www.a2a-registry.org/submit) |
+| 🎮 **[Meta Agent Orchestration Playground](https://www.a2a-registry.org/playground)** | Multi-agent collaboration sandbox | Real-time conversational agent discovery, semantic task routing across live registered agents | [Open Playground](https://www.a2a-registry.org/playground) |
+| 📦 **[Agent Card Hosting](https://www.a2a-registry.org/tools/builder/hosting)** | Deployment & hosting guides | Production templates for Cloudflare Workers, Next.js, FastAPI, Express.js, and Nginx reverse proxies | [View Guides](https://www.a2a-registry.org/tools/builder/hosting) |
+| 📖 **[A2A v1.0 Specification Guide](https://www.a2a-registry.org/resources/spec)** | Interactive specification companion | Complete structural walkthrough, v0.3 ➔ v1.0 migration guides, MIME type rules, security schemes | [Read Spec Guide](https://www.a2a-registry.org/resources/spec) |
+| ⚡ **[Decentralized Discovery API](https://www.a2a-registry.org/resources/guide/api)** | Programmatic agent discovery | `POST /a2a/discover` semantic search API for autonomous agents to discover counterpart agents at runtime | [API Docs](https://www.a2a-registry.org/resources/guide/api) |
 
 ---
 
-## 🔍 How to Use This List
+## 📚 Table of Contents
 
-1. **Start here** → Pick a category above matching your need
-2. **Verify** → Click any registry link to see live verification status, Agent Card, and health metrics
-3. **Integrate** → Copy the `Agent Card` URL or SDK import; all entries are production-ready
-4. **Contribute** → See [CONTRIBUTING.md](CONTRIBUTING.md) — we welcome PRs for verified resources
-
----
-
-## 📊 Verification Badges
-
-| Badge | Meaning |
-|-------|---------|
-| ✅ **DNS** | Domain ownership verified via DNS TXT (`_a2a.domain`) |
-| ✅ **ANS** | GoDaddy ANS verified identity |
-| ✅ **GitHub** | GitHub organization ownership verified |
-| ✅ **Claimed** | Owner claimed the listing in registry |
-| ⚠️ **Unclaimed** | Valid Agent Card found, owner not yet claimed |
-
-> **Policy:** Only ✅ DNS / ✅ ANS / ✅ GitHub / ✅ Claimed entries appear in "Promoted" sections. Unclaimed entries are listed in category files with ⚠️ badge.
+| Category | Description |
+|---|---|
+| [📋 **Protocol & Specifications**](PROTOCOL.md) | Official specifications, JSON schemas, transport bindings (HTTP, gRPC, WebSocket), extensions |
+| [🏗️ **Frameworks & Runtimes**](FRAMEWORKS.md) | Agent frameworks with native A2A support (Google ADK, LangGraph, CrewAI, Agno, Mastra, etc.) |
+| [🤖 **Verified Agents & Servers**](AGENTS.md) | Real-world production agents with live Agent Cards across search, finance, dev tools, and security |
+| [🛠️ **Developer Tools & SDKs**](TOOLS.md) | Official & community SDKs across Python, TypeScript, Go, Rust, C#, Ruby, C++, plus validators and CLIs |
+| [🔐 **Identity, Auth & Payments**](IDENTITY.md) | Cryptographic trust (JWS/JCS), DNS TXT verification, GoDaddy ANS, OID4VP, and x402 agent payments |
+| [📦 **Registries & Discovery**](REGISTRIES.md) | Decentralized discovery protocols, global registries, agent marketplaces, and search engines |
+| [📖 **Learning & Tutorials**](LEARNING.md) | Official guides, code labs, framework integration tutorials, and runnable hello-world scaffolds |
+| [🌐 **Ecosystem & Integrations**](ECOSYSTEM.md) | MCP ↔ A2A bridges, cross-protocol gateways (ANP, ERC-8004), enterprise platforms |
 
 ---
 
-## 📄 Category Files
+## 📊 Verification Tiers
 
-Each category is a separate Markdown file for maintainability:
+To ensure authenticity across all listings, entries are categorized with verified badges:
 
-- [`PROTOCOL.md`](PROTOCOL.md) — Specs, extensions, schemas
-- [`FRAMEWORKS.md`](FRAMEWORKS.md) — Frameworks with native A2A
-- [`AGENTS.md`](AGENTS.md) — Verified agents by domain
-- [`TOOLS.md`](TOOLS.md) — SDKs, CLIs, validators, generators
-- [`IDENTITY.md`](IDENTITY.md) — Auth, DID, payments, verification
-- [`REGISTRIES.md`](REGISTRIES.md) — Discovery layers, marketplaces
-- [`LEARNING.md`](LEARNING.md) — Tutorials, courses, certifications
-- [`ECOSYSTEM.md`](ECOSYSTEM.md) — MCP, ANP, gateways, enterprise
+| Badge | Type | Verification Method |
+|---|---|---|
+| ✅ **DNS** | Domain Verified | Cryptographic match or ownership validated via `_a2a.domain` DNS TXT records |
+| ✅ **ANS** | GoDaddy ANS | Registered and resolvable through GoDaddy Agent Name Service (`a2a://`) |
+| ✅ **GitHub** | Organization Verified | Authenticated repository ownership via GitHub organization identity |
+| ✅ **Claimed** | Owner Claimed | Claimed and verified by the original author on the Global A2A Registry |
+| ⚠️ **Unclaimed** | Unclaimed Listing | Valid, conformant `agent-card.json` found online, but awaiting owner verification |
 
 ---
 
 ## 🤝 Contributing
 
-We accept PRs for **verified, production-ready** resources. See [CONTRIBUTING.md](CONTRIBUTING.md) for:
-- Inclusion criteria & verification checklist
-- Category-specific templates
-- Automated validation via our [Validator](https://a2a-registry.org/tools/validator)
+We welcome contributions of **real, verified, and production-ready** A2A resources!
+
+1. Check our [Contribution Guidelines](CONTRIBUTING.md).
+2. Validate your `agent-card.json` with the [A2A Validator](https://www.a2a-registry.org/tools/validator).
+3. Submit a pull request to the appropriate category file.
 
 ---
 
 ## 📜 License
 
-[MIT](LICENSE) — Free to use, fork, and extend.
+This repository is licensed under the [MIT License](LICENSE).
 
 ---
 
-## 🔗 Related
+## 🔗 Official & Partner Links
 
-- **A2A Registry** — [a2a-registry.org](https://a2a-registry.org) (live verification, discovery, analytics)
-- **Official A2A Spec** — [a2aproject.github.io/A2A](https://a2aproject.github.io/A2A)
-- **Official Samples** — [github.com/a2aproject/a2a-samples](https://github.com/a2aproject/a2a-samples)
-- **Awesome A2A (ai-boost)** — [github.com/ai-boost/awesome-a2a](https://github.com/ai-boost/awesome-a2a) (broader, uncurated)
-- **Awesome A2A (pab1it0)** — [github.com/pab1it0/awesome-a2a](https://github.com/pab1it0/awesome-a2a) (server-focused)
-- **Awesome Agent Evolution** — [github.com/EvoMap/awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution) (memory, self-improvement, multi-agent)
+- **Global A2A Registry**: [www.a2a-registry.org](https://www.a2a-registry.org)
+- **Official A2A Protocol Project**: [github.com/a2aproject/A2A](https://github.com/a2aproject/A2A)
+- **Official A2A Specification Docs**: [a2aproject.github.io/A2A](https://a2aproject.github.io/A2A)
+- **Official A2A Code Samples**: [github.com/a2aproject/a2a-samples](https://github.com/a2aproject/a2a-samples)
 
 ---
 
-*Curated with ❤️ by the [A2A Registry](https://a2a-registry.org) team. Last updated: 2026-09-01.*
+*Curated by the [Global A2A Registry](https://www.a2a-registry.org) community. Last updated: September 2026.*

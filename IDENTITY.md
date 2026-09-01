@@ -8,7 +8,7 @@
 
 | Solution | Method | Purpose | Repo |
 |----------|--------|---------|------|
-| **DID-A2A** | `did:a2a` | Agent identity resolution via DID | [a2aproject/did-a2a](https://github.com/a2aproject/did-a2a) |
+| **W3C DID Core** | `did:key` / `did:web` | Decentralized identifier resolution for autonomous agents | [w3.org/TR/did-core](https://www.w3.org/TR/did-core/) |
 | **ERC-8004 / ERC-8282** | EVM | On-chain agent identity & discovery | [eips.ethereum.org](https://eips.ethereum.org/EIPS/eip-8004) |
 | **ANP (Agent Name Protocol)** | `anp://` | Human-readable names → Agent Cards | [agent-name-protocol](https://github.com/agent-name-protocol) |
 | **GoDaddy ANS** | `a2a://` | DNS-backed agent names | [godaddy.com/ans](https://godaddy.com/ans) |

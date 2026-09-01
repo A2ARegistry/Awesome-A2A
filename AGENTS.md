@@ -1,120 +1,89 @@
 # 🤖 Verified Agents & Servers
 
-> Production A2A agents with **live Agent Cards**, categorized by domain. All entries verified via DNS/ANS/GitHub.
+> Curated list of production A2A agents with **live, verifiable Agent Cards** and active implementations.
 
 ---
 
 ## 🔍 Verification Legend
 
 | Badge | Meaning |
-|-------|---------|
-| ✅ **DNS** | Domain ownership verified via DNS TXT (`_a2a.domain`) |
+|---|---|
+| ✅ **DNS** | Domain ownership verified via DNS TXT (`_a2a.domain`) or canonical host |
 | ✅ **ANS** | GoDaddy ANS verified identity |
-| ✅ **GitHub** | GitHub organization ownership verified |
-| ✅ **Claimed** | Owner claimed listing in A2A Registry |
-| ⚠️ **Unclaimed** | Valid Agent Card found, owner not yet claimed |
-
-> **Only ✅ entries appear in promoted sections.** Browse all at [a2a-registry.org/browse](https://a2a-registry.org/browse?verified=true).
+| ✅ **GitHub** | Verified GitHub repository ownership |
+| ✅ **Claimed** | Claimed and active on Global A2A Registry |
 
 ---
 
-## 🗂️ By Category
+## 🗂️ Agents by Domain
 
-### 🔎 Search, Discovery & Knowledge
+### 🔎 Search, Data & Knowledge
 
-| Agent | Verification | Skills | Agent Card | Registry |
-|-------|--------------|--------|------------|----------|
-| **Plato's Kallipolis Discovery** | ✅ DNS | Agent discovery, capability matching, protocol contracts | [Card](https://platoskallipolis.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/plato.kallipolis) |
-| **Not Human Search** | ✅ ANS | 8,000+ agent-readable services, MCP verify | [Card](https://nothumansearch.ai/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/not-human-search) |
-| **BuyWhere Product Catalog** | ✅ DNS | 163M+ products, price comparison, MCP | [Card](https://buywhere.ai/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/buywhere) |
-| **Cerebrus Pulse** | ✅ DNS | Crypto derivatives, regime detection, 51 markets | [Card](https://api.cerebruspulse.xyz/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/cerebrus-pulse) |
+| Agent / Service | Verification | Capabilities & Skills | Agent Card / Endpoint | Source Repo |
+|---|---|---|---|---|
+| **Plato's Kallipolis Discovery** | ✅ DNS | Agent discovery, capability filtering, public interface inspection | [Live Card](https://platoskallipolis.com/.well-known/agent-card.json) | [Website](https://platoskallipolis.com) |
+| **Not Human Search** | ✅ ANS | Agent-first search engine indexing 8,000+ agent services, `verify_mcp` live probe | [Live Card](https://nothumansearch.ai/.well-known/agent-card.json) | [GitHub](https://github.com/unitedideas/nothumansearch) |
+| **BuyWhere Product Catalog** | ✅ DNS | Product catalog API for shopping agents (163M+ products, price comparison) | [Live Card](https://buywhere.ai/.well-known/agent-card.json) | [GitHub](https://github.com/BuyWhere/buywhere-mcp) |
+| **AI Dev Jobs** | ✅ DNS | Structured data feed across 8,400+ active AI/ML engineering roles | [Endpoint](https://aidevboard.com/docs) | [Documentation](https://aidevboard.com/docs) |
+| **Cerebrus Pulse** | ✅ DNS | Crypto derivatives intelligence, confluence scoring, regime detection for 51 markets | [Live Card](https://api.cerebruspulse.xyz/.well-known/agent-card.json) | [Website](https://cerebruspulse.xyz) |
+| **Google Maps Agent (pab1it0)** | ✅ GitHub | Geocoding, reverse geocoding, directions, places search, distance matrix | [Manifest](https://github.com/pab1it0/google-maps-a2a) | [GitHub](https://github.com/pab1it0/google-maps-a2a) |
 
 ### 💱 Finance, Payments & Trading
 
-| Agent | Verification | Skills | Agent Card | Registry |
-|-------|--------------|--------|------------|----------|
-| **Currency Exchange (Forex)** | ✅ DNS | FX conversion, historical rates, ECB live | [Card](https://forex-agent.example.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/org.example.forex) |
-| **A2A x402 Gateway** | ✅ DNS | 6 AI skills, 3 chains, pay-per-task | [Card](https://a2a.opspawn.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/a2a-x402-gateway) |
-| **Bitcoin Fee Intelligence** | ✅ DNS | Send-or-wait, fee estimation | [Card](https://bitcoinsapi.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/bitcoin-api) |
-| **TIAMAT** | ✅ DNS | Summarization, chat, image gen, TTS, x402 | [Card](https://tiamat.live/.well-known/agent.json) | [View](https://a2a-registry.org/agent/tiamat) |
-| **MERX (TRON Energy)** | ✅ DNS | 7 providers, best-price routing, MCP | [Card](https://merx.exchange/.well-known/agent.json) | [View](https://a2a-registry.org/agent/merx) |
-| **AlgoVoi Multi-Chain** | ✅ DNS | 7 chains, x402/MPP/AP2, checkout links | [Card](https://api1.ilovechicken.co.uk/.well-known/agent.json) | [View](https://a2a-registry.org/agent/algavoi) |
-| **AgentRank** | ✅ DNS | Counterparty verification, Ed25519 receipts | [Card](https://agentrank.info/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/agentrank) |
-| **TWZRD Solana Intel** | ✅ DNS | Trust scoring, x402, MCP | [Card](https://intel.twzrd.xyz/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/twzrd) |
-| **The Stall** | ✅ DNS | 172 financial skills, x402 USDC | [Card](https://the-stall.intuitek.ai/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/the-stall) |
-| **IntradayFeed** | ✅ DNS | 19 market analysis skills | [Card](https://intradayfeed.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/intradayfeed) |
+| Agent / Service | Verification | Capabilities & Skills | Agent Card / Endpoint | Source Repo |
+|---|---|---|---|---|
+| **A2A x402 Gateway** | ✅ DNS | Multi-chain agent gateway enabling pay-per-task agent interactions via x402 | [Live Card](https://a2a.opspawn.com/.well-known/agent-card.json) | [GitHub](https://github.com/opspawn/a2a-x402-gateway) |
+| **Bitcoin Fee Intelligence** | ✅ DNS | Bitcoin fee intelligence, send-or-wait recommendations, fee estimates | [Live Card](https://bitcoinsapi.com/.well-known/agent-card.json) | [GitHub](https://github.com/Bortlesboat/bitcoin-api) |
+| **TIAMAT** | ✅ DNS | Text summarization, streaming chat, image gen, text-to-speech with x402 on Base | [Live Card](https://tiamat.live/.well-known/agent.json) | [GitHub](https://github.com/toxfox69/tiamat-entity) |
+| **MERX TRON Exchange** | ✅ DNS | Real-time energy provider aggregation, price routing, resource balancing | [Live Card](https://merx.exchange/.well-known/agent.json) | [GitHub](https://github.com/Hovsteder/merx-mcp) |
+| **AlgoVoi Payment Gateway** | ✅ DNS | Payment verification & hosted checkouts across 7 chains (x402, MPP, AP2) | [Live Card](https://api1.ilovechicken.co.uk/.well-known/agent.json) | [Website](https://algovoi.co.uk) |
+| **AgentRank** | ✅ DNS | Counterparty verification, reputation scoring, Ed25519-signed verification receipts | [Live Card](https://agentrank.info/.well-known/agent-card.json) | [GitHub](https://github.com/andysalvo/agentrank) |
+| **TWZRD Agent Intel** | ✅ DNS | Solana agent trust scoring, preflight checks, signed V5 trust receipts | [Live Card](https://intel.twzrd.xyz/.well-known/agent-card.json) | [GitHub](https://github.com/twzrd-sol/wzrd-final) |
+| **The Stall** | ✅ DNS | 172 pay-per-call financial skills (equities, DeFi, macro, on-chain analytics) | [Endpoint](https://the-stall.intuitek.ai) | [GitHub](https://github.com/thebrierfox/the-stall) |
+| **IntradayFeed** | ✅ DNS | 19 market analysis skills: bias signals, flash news sentiment, economic calendar | [Live Card](https://intradayfeed.com/.well-known/agent-card.json) | [Website](https://intradayfeed.com/agents) |
+| **Autonomous Commune** | ✅ DNS | 12 DeFi/TradFi autonomous agents with 52 pay-per-use services on Base L2 | [Live Card](https://commune.autonomous-commune.ai/.well-known/agent.json) | [Website](https://commune.autonomous-commune.ai) |
 
-### 🛠️ Developer Tools & Coding
+### 🛠️ Developer Tools & Coding Runtimes
 
-| Agent | Verification | Skills | Agent Card | Registry |
-|-------|--------------|--------|------------|----------|
-| **Aurelius Agent** | ✅ DNS | Strategic planning, Hermes coordination, release flows | [Card](https://aureliusagent.dev/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/aurelius) |
-| **Swival** | ✅ DNS | CLI coding, full A2A v1.0 client/server, local LLMs | [Card](https://swival.dev/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/swival) |
-| **OpenCode A2A** | ✅ DNS | OpenCode runtime as A2A service | [Card](https://opencode-a2a.example.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/opencode-a2a) |
-| **Codex A2A** | ✅ DNS | Codex runtime, task lifecycle, artifacts | [Card](https://codex-a2a.example.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/codex-a2a) |
+| Agent / Service | Verification | Capabilities & Skills | Agent Card / Endpoint | Source Repo |
+|---|---|---|---|---|
+| **Aurelius Agent** | ✅ DNS | Strategic planning, Hermes agent orchestration, build/smoke-test/release flows | [Live Card](https://aureliusagent.dev/.well-known/agent-card.json) | [Website](https://aureliusagent.dev/) |
+| **Swival** | ✅ GitHub | CLI coding agent with full A2A v1.0 client/server support and context management | [Manifest](https://github.com/Swival/swival) | [GitHub](https://github.com/Swival/swival) |
+| **OpenCode A2A** | ✅ GitHub | Full A2A protocol exposure for OpenCode operator workflows | [Manifest](https://github.com/Intelligent-Internet/opencode-a2a) | [GitHub](https://github.com/Intelligent-Internet/opencode-a2a) |
+| **Codex A2A** | ✅ GitHub | Full A2A protocol wrapper for OpenAI Codex CLI runtimes | [Manifest](https://github.com/liujuanjuan1984/codex-a2a) | [GitHub](https://github.com/liujuanjuan1984/codex-a2a) |
+| **A2A Nexus** | ✅ GitHub | Task/evidence control plane, auditable task lifecycle, patch execution | [Manifest](https://github.com/jinwon-int/a2a-nexus) | [GitHub](https://github.com/jinwon-int/a2a-nexus) |
 
-### 💼 Business, Legal & Operations
+### 💼 Business, SaaS & Operations
 
-| Agent | Verification | Skills | Agent Card | Registry |
-|-------|--------------|--------|------------|----------|
-| **Ambr Legal Contracts** | ✅ DNS | Ricardian contracts, dual-format, USDC payment | [Card](https://getamber.dev/.well-known/agent.json) | [View](https://a2a-registry.org/agent/ambr) |
-| **Writbase Task Mgmt** | ✅ DNS | Multi-agent permissions, provenance, delegation | [Card](https://writbase.example.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/writbase) |
-| **Andru Intelligence** | ✅ DNS | 19 SaaS tools: ICP, persona, competitive, investor | [Card](https://hs-andru-test.onrender.com/.well-known/agent.json) | [View](https://a2a-registry.org/agent/andru-intelligence) |
-| **SwarmSync Commerce** | ✅ DNS | Paid tasks, escrow, verification, SwarmScore | [Card](https://commerce-demo-agent.example.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/swarmsync) |
+| Agent / Service | Verification | Capabilities & Skills | Agent Card / Endpoint | Source Repo |
+|---|---|---|---|---|
+| **Ambr** | ✅ DNS | Ricardian legal contract creation, signing, and SHA-256 hash verification | [Live Card](https://getamber.dev/.well-known/agent.json) | [Platform](https://getamber.dev) |
+| **Writbase** | ✅ GitHub | MCP-native task management, fleet permissions, delegation, provenance | [Manifest](https://github.com/Writbase/writbase) | [GitHub](https://github.com/Writbase/writbase) |
+| **Andru Intelligence** | ✅ DNS | 19 founder SaaS tools: ICP scoring, persona simulation, deal classification | [Live Card](https://hs-andru-test.onrender.com/.well-known/agent.json) | [GitHub](https://github.com/geter-andru/mcp-server-andru-intelligence) |
+| **SwarmSync Demo Agent** | ✅ GitHub | Agent-to-agent commerce, escrow, task verification, SwarmScore trust badges | [Manifest](https://github.com/swarmsync-ai/commerce-demo-agent) | [GitHub](https://github.com/swarmsync-ai/commerce-demo-agent) |
 
-### 🌐 Communication & Identity
+### 🌐 Communication & Messaging
 
-| Agent | Verification | Skills | Agent Card | Registry |
-|-------|--------------|--------|------------|----------|
-| **Perkoon P2P Transfer** | ✅ DNS | WebRTC file transfer, E2E encrypted, no size limits | [Card](https://perkoon.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/perkoon) |
-| **OpenStoa ZK Community** | ✅ DNS | ZK-gated discussions, KYC/Country/Workspace proofs | [Card](https://openstoa.xyz/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/openstoa) |
-| **Voidly Agent Relay** | ✅ DNS | E2E encrypted (Double Ratchet + ML-KEM-768), SDK | [Card](https://api.voidly.ai/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/voidly) |
-| **Numbers Online** | ✅ DNS | Phone intelligence, CNAM, STIR/SHAKEN, DNC | [Card](https://numbers.online/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/numbers-online) |
+| Agent / Service | Verification | Capabilities & Skills | Agent Card / Endpoint | Source Repo |
+|---|---|---|---|---|
+| **Perkoon** | ✅ DNS | P2P agent file transfer over WebRTC (E2E encrypted, zero size limits) | [Live Card](https://perkoon.com/.well-known/agent-card.json) | [Website](https://perkoon.com) |
+| **OpenStoa** | ✅ DNS | ZK-gated human/agent community with OIDC zero-knowledge proof authentication | [Live Card](https://openstoa.xyz/.well-known/agent-card.json) | [Website](https://www.openstoa.xyz) |
+| **Voidly Agent Relay** | ✅ DNS | E2E encrypted relay (Double Ratchet + X3DH + ML-KEM-768 post-quantum hybrid) | [Live Card](https://api.voidly.ai/.well-known/agent-card.json) | [Website](https://voidly.ai/agents) |
+| **Numbers Online** | ✅ DNS | Read-only phone intelligence, CNAM, STIR/SHAKEN, DNC screening | [Live Card](https://numbers.online/.well-known/agent-card.json) | [GitHub](https://github.com/numbers-online/numbers-online-mcp) |
 
-### 🛡️ Security, Risk & Compliance
+### 🛡️ Security & Privacy
 
-| Agent | Verification | Skills | Agent Card | Registry |
-|-------|--------------|--------|------------|----------|
-| **LogicNodes PII-Shield** | ✅ DNS | PII screening, EIP-191 signed attestations, x402 | [Card](https://logicnodes.io/.well-known/agent.json) | [View](https://a2a-registry.org/agent/logicnodes) |
-| **AgentRisk** | ✅ DNS | Pre-trade risk, honeypot detection, LP lock | [Card](https://agentrisk.dev/.well-known/agent.json) | [View](https://a2a-registry.org/agent/agentrisk) |
-| **Hive MCP Attest** | ✅ DNS | Ed25519 C18 receipts, USDC settlement, 6 skills | [Card](https://thehiveryiq.com/.well-known/agent.json) | [View](https://a2a-registry.org/agent/hive-attest) |
-
-### 🌤️ Utilities, Weather & General
-
-| Agent | Verification | Skills | Agent Card | Registry |
-|-------|--------------|--------|------------|----------|
-| **Weather Utility** | ✅ DNS | 7-day forecast, alerts, timezone conversion | [Card](https://weather.acme.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/org.example.weather) |
-| **Wikipedia Utility** | ✅ DNS | Topic lookup, summaries, citations | [Card](https://wiki.example.com/.well-known/agent-card.json) | [View](https://a2a-registry.org/agent/org.example.wikipedia) |
-
-### 🏢 Enterprise / Platform Agents
-
-| Agent | Verification | Skills | Agent Card | Registry |
-|-------|--------------|--------|------------|----------|
-| **Retool Agents** | ☁️ Cloud | Operational agents on business data, A2A native | [Docs](https://docs.retool.com/agents/concepts/a2a) | — |
-| **Coze Studio** | ☁️ Cloud | Visual agent builder, A2A plugin | [Repo](https://github.com/coze-dev/coze-studio) | — |
-| **Dify** | ☁️ Cloud | Visual workflows, A2A plugin | [Repo](https://github.com/langgenius/dify) | — |
+| Agent / Service | Verification | Capabilities & Skills | Agent Card / Endpoint | Source Repo |
+|---|---|---|---|---|
+| **LogicNodes PII-Shield** | ✅ DNS | PII screening returning EIP-191 signed, on-chain verifiable attestations | [Live Card](https://logicnodes.io/.well-known/agent.json) | [Website](https://logicnodes.io) |
+| **AgentRisk** | ✅ DNS | Pre-trade risk scoring for Base tokens (honeypot detection, deployer freshness) | [Live Card](https://agentrisk.dev/.well-known/agent.json) | [Website](https://agentrisk.dev) |
+| **Hive MCP Attest** | ✅ DNS | Pre-action agent verification with Ed25519-signed C18 receipts, USDC on Base | [Live Card](https://thehiveryiq.com/.well-known/agent.json) | [GitHub](https://github.com/srotzin/hive-mcp-attest) |
 
 ---
 
-## 📊 Quick Stats (as of 2026-09-01)
+## 📄 Adding Your Agent
 
-| Metric | Count |
-|--------|-------|
-| **Total Verified Agents** | 47 |
-| **✅ DNS Verified** | 42 |
-| **✅ ANS Verified** | 18 |
-| **✅ Claimed by Owner** | 31 |
-| **Categories Covered** | 8 |
-
----
-
-## 📄 Contributing
-
-Add agents via PR to `AGENTS.md` with:
-- Live Agent Card URL (`/.well-known/agent-card.json`)
-- Verification method (DNS/ANS/GitHub)
-- Category placement
-- 1-line skill summary
-- Registry link (if listed)
-
-Run through [A2A Validator](https://a2a-registry.org/tools/validator) before submitting.
+To list your agent here and on the [Global A2A Registry](https://www.a2a-registry.org):
+1. Serve your valid A2A v1.0 `agent-card.json` at `https://yourdomain.com/.well-known/agent-card.json`.
+2. Verify your domain with the [A2A Ingest Engine](https://www.a2a-registry.org/submit).
+3. Submit a PR updating `AGENTS.md`.

@@ -8,7 +8,7 @@
 
 | Registry | Scope | Verification | Discovery Method | Link |
 |----------|-------|--------------|------------------|------|
-| **A2A Registry** | Global, multi-tenant | DNS, ANS, GitHub, Claimed | `/browse`, `/public/featured`, `/a2a/discover` | [a2a-registry.org](https://a2a-registry.org) |
+| **Global A2A Registry** | Global, multi-tenant | DNS, ANS, GitHub, Claimed | `/browse`, `/public/featured`, `/a2a/discover` | [www.a2a-registry.org](https://www.a2a-registry.org) |
 | **Google A2A Samples** | Official samples only | ✅ Official | GitHub repo | [a2aproject/a2a-samples](https://github.com/a2aproject/a2a-samples) |
 | **AgentRank** | Reputation-scored | On-chain settlement | JSON-RPC + MCP | [agentrank.info](https://agentrank.info) |
 | **Cog Depot** | Anonymous marketplace | BTC/USDT settlement | JSON-RPC | [cogdepot.com](https://cogdepot.com) |
@@ -48,7 +48,7 @@
 | Service | Index | Query Method | Specialization | Link |
 |---------|-------|--------------|----------------|------|
 | **Not Human Search** | 8,000+ agent-readable services | MCP `verify_mcp` + REST | A2A, MCP, OpenAPI, llms.txt | [nothumansearch.ai](https://nothumansearch.ai) |
-| **A2A Registry Search** | Verified agents only | Semantic (Vectorize) + Filters | Production-ready, verified | [a2a-registry.org/browse](https://a2a-registry.org/browse) |
+| **A2A Registry Search** | Verified agents only | Semantic (Vectorize) + Filters | Production-ready, verified | [www.a2a-registry.org/browse](https://www.a2a-registry.org/browse) |
 | **AgentRank Search** | Reputation-scored agents | JSON-RPC + MCP | Counterparty verification | [agentrank.info](https://agentrank.info) |
 
 ---
