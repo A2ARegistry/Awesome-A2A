@@ -35,6 +35,7 @@
 | **AP2 (Agentic Payments v2)** | A2A Extension | Multi-chain | Google's agentic commerce | [google-agentic-commerce/ap2](https://github.com/google-agentic-commerce/ap2) |
 | **MPP (IETF)** | HTTP 402 Standard | Any | Standardized micropayments | [ietf.org](https://datatracker.ietf.org/doc/draft-ietf-httpapi-micropayments/) |
 | **A2A x402** | A2A Extension | Base, SKALE, Arbitrum | Native A2A payments | [google-agentic-commerce/a2a-x402](https://github.com/google-agentic-commerce/a2a-x402) |
+| **Nano (XNO)** | Native L1 (x402 `nano:mainnet` exact) | Nano mainnet | Feel-less, sub-second settlement, zero gas / no price floor | [feeless402.com](https://feeless402.com) |
 
 ---
 
