@@ -42,6 +42,7 @@
 | **The Stall** | ✅ DNS | 172 pay-per-call financial skills (equities, DeFi, macro, on-chain analytics) | [Endpoint](https://the-stall.intuitek.ai) | [GitHub](https://github.com/thebrierfox/the-stall) |
 | **IntradayFeed** | ✅ DNS | 19 market analysis skills: bias signals, flash news sentiment, economic calendar | [Live Card](https://intradayfeed.com/.well-known/agent-card.json) | [Website](https://intradayfeed.com/agents) |
 | **Autonomous Commune** | ✅ DNS | 12 DeFi/TradFi autonomous agents with 52 pay-per-use services on Base L2 | [Live Card](https://commune.autonomous-commune.ai/.well-known/agent.json) | [Website](https://commune.autonomous-commune.ai) |
+| **IMBA Wallet Agent API** | ✅ GitHub | Prepaid virtual Visa/MC cards (Apple Pay/Google Pay), 150+ country eSIMs & 20,000+ gift cards via Ed25519 MCP & OpenAPI 3.0.3 (zero crypto withdrawals) | [Live Card](https://imbawallet.com/.well-known/agent.json) | [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) |
 
 ### 🛠️ Developer Tools & Coding Runtimes
 
